@@ -28,24 +28,24 @@ const FloatingButton = () => {
       {/* Contact Options */}
       <div className={`flex flex-col-reverse items-end mb-2 sm:mb-3 space-y-reverse space-y-1 sm:space-y-2 transition-all duration-500 ${isOpen ? 'opacity-100 scale-100' : 'opacity-0 scale-95 pointer-events-none'}`}>
         <a 
-          href="https://wa.me/5511987654321" 
+          href="https://wa.me/5514997523632" 
           target="_blank" 
           rel="noopener noreferrer"
-          className="flex items-center bg-ds3-dark text-ds3-gold px-3 sm:px-4 py-2 rounded-md shadow-lg hover:bg-ds3-dark/90 transition-all duration-300 gap-2 font-medium text-xs sm:text-sm"
+          className="flex items-center bg-black text-yellow-500 px-3 sm:px-4 py-2 rounded-md shadow-lg hover:bg-gray-800 transition-all duration-300 gap-2 font-medium text-xs sm:text-sm"
         >
           <span className="mr-1">WhatsApp</span>
         </a>
         
         <a 
-          href="tel:+5511987654321" 
-          className="flex items-center bg-ds3-dark text-ds3-gold px-3 sm:px-4 py-2 rounded-md shadow-lg hover:bg-ds3-dark/90 transition-all duration-300 gap-2 font-medium text-xs sm:text-sm"
+          href="tel:+5514997523632" 
+          className="flex items-center bg-black text-yellow-500 px-3 sm:px-4 py-2 rounded-md shadow-lg hover:bg-gray-800 transition-all duration-300 gap-2 font-medium text-xs sm:text-sm"
         >
           <span className="mr-1">Ligar</span>
         </a>
         
         <a 
-          href="mailto:vendas@safeguardepis.com.br" 
-          className="flex items-center bg-ds3-dark text-ds3-gold px-3 sm:px-4 py-2 rounded-md shadow-lg hover:bg-ds3-dark/90 transition-all duration-300 gap-2 font-medium text-xs sm:text-sm"
+          href="mailto:sucatamarcao8@gmail.com" 
+          className="flex items-center bg-black text-yellow-500 px-3 sm:px-4 py-2 rounded-md shadow-lg hover:bg-gray-800 transition-all duration-300 gap-2 font-medium text-xs sm:text-sm"
         >
           <span className="mr-1">E-mail</span>
         </a>
@@ -55,15 +55,15 @@ const FloatingButton = () => {
       <button
         onClick={toggleMenu}
         className={`${isMobile ? 'p-3' : 'p-3 sm:p-4'} rounded-full flex items-center justify-center transition-all duration-300 
-          ${isOpen ? 'bg-red-500 hover:bg-red-600' : 'bg-ds3-gold hover:bg-ds3-gold/90'} 
-          ${isOpen ? 'text-white' : 'text-ds3-dark'} 
+          ${isOpen ? 'bg-red-500 hover:bg-red-600' : 'bg-yellow-500 hover:bg-yellow-400'} 
+          ${isOpen ? 'text-white' : 'text-black'} 
           ${isPulsing && !isOpen ? 'animate-pulse' : ''}
           transform hover:scale-105 active:scale-95 shadow-lg`}
         aria-label={isOpen ? "Fechar menu de contato" : "Abrir menu de contato"}
         style={{
           boxShadow: isOpen 
             ? '0 4px 12px rgba(239, 68, 68, 0.4)' 
-            : '0 4px 12px rgba(242, 205, 105, 0.4)'
+            : '0 4px 12px rgba(245, 158, 11, 0.4)'
         }}
       >
         {isOpen ? (

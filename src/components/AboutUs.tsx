@@ -1,58 +1,58 @@
+
 import React from 'react';
-import { Check } from 'lucide-react';
-import { Card, CardContent } from '@/components/ui/card';
+import { Check, Users, Award, Truck } from 'lucide-react';
+
 const AboutUs = () => {
-  return <>
-      {/* Light Section - Somos Especialistas */}
-      <section id="about" className="py-12 sm:py-16 lg:py-20 bg-transparent">
+  return (
+    <>
+      {/* História da Empresa */}
+      <section id="sobre" className="py-12 sm:py-16 lg:py-20 bg-white">
         <div className="container-custom px-4">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-black mb-6">Nossa História</h2>
+            <p className="text-lg text-gray-700 leading-relaxed">
+              Uma trajetória de dedicação, crescimento e tradição familiar
+            </p>
+          </div>
+          
           <div className="flex flex-col lg:flex-row gap-8 sm:gap-12 items-center">
             {/* Left Column - Content */}
             <div className="lg:w-1/2 text-center lg:text-left">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-2">Somos Especialistas em EPIs</h2>
-              <p className="mb-4 sm:mb-6 text-gray-950 text-sm sm:text-base leading-relaxed">
-                Fornecimento de equipamentos de proteção individual e soluções de segurança para diversos setores industriais.
-              </p>
-              
-              <div className="space-y-4 sm:space-y-6 mb-4 sm:mb-6">
-                <p className="text-zinc-950 text-sm sm:text-base leading-relaxed">
-                  Oferecemos uma linha completa de EPIs, incluindo capacetes, óculos de proteção, luvas, 
-                  calçados de segurança, cintos de segurança, máscaras e respiradores. Todos os nossos 
-                  produtos possuem Certificado de Aprovação (CA) do Ministério do Trabalho e são 
-                  testados rigorosamente para garantir máxima proteção aos trabalhadores.
-                </p>
-                
-                <div className="p-4 sm:p-6 rounded-lg border-l-4 border-ds3-gold bg-gray-300">
-                  <p className="text-zinc-950 text-sm sm:text-base leading-relaxed">
-                    Atendemos às principais normas regulamentadoras (NRs) do trabalho, especializando-nos 
-                    em soluções para trabalhos em altura (NR 35), espaços confinados (NR 33), 
-                    soldagem e corte (NR 12), e proteção contra riscos elétricos (NR 10). 
-                    Nossa equipe técnica oferece consultoria especializada para identificar 
-                    os EPIs mais adequados para cada ambiente de trabalho.
+              <div className="space-y-6 mb-8">
+                <div className="bg-yellow-50 p-6 rounded-lg border-l-4 border-yellow-500">
+                  <h3 className="text-xl font-semibold text-black mb-3">2001 - O Início</h3>
+                  <p className="text-gray-800 leading-relaxed">
+                    Tudo começou na varanda da casa do Sr. Marcos José da Silva, conhecido carinhosamente 
+                    como "Marcão". Com determinação e visão empreendedora, iniciou o negócio de sucata 
+                    como uma oportunidade de crescimento familiar.
                   </p>
                 </div>
-              </div>
-              
-              {/* Key Points */}
-              <div className="space-y-3 sm:space-y-4">
-                <div className="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left">
-                  <div className="bg-ds3-gold/10 p-1 rounded-full mb-2 sm:mb-0 sm:mr-3 sm:mt-1 flex-shrink-0">
-                    <Check className="text-ds3-dark" size={16} />
-                  </div>
-                  <div>
-                    <h4 className="text-base sm:text-lg font-semibold text-gray-900">Produtos Certificados</h4>
-                    <p className="text-zinc-950 text-sm sm:text-base">Todos os EPIs com CA válido e testados conforme normas</p>
-                  </div>
+                
+                <div className="bg-yellow-50 p-6 rounded-lg border-l-4 border-yellow-500">
+                  <h3 className="text-xl font-semibold text-black mb-3">2006 - A Expansão</h3>
+                  <p className="text-gray-800 leading-relaxed">
+                    Em junho de 2006, Marcão tomou a decisão de alugar um barracão para poder 
+                    legalizar a empresa e expandir as operações. Este foi um marco importante 
+                    que permitiu o crescimento estruturado do negócio.
+                  </p>
                 </div>
                 
-                <div className="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left">
-                  <div className="bg-ds3-gold/10 p-1 rounded-full mb-2 sm:mb-0 sm:mr-3 sm:mt-1 flex-shrink-0">
-                    <Check className="text-ds3-dark" size={16} />
-                  </div>
-                  <div>
-                    <h4 className="text-base sm:text-lg font-semibold text-gray-900">Consultoria Técnica</h4>
-                    <p className="text-zinc-950 text-sm sm:text-base">Assessoria especializada na escolha dos EPIs adequados</p>
-                  </div>
+                <div className="bg-yellow-50 p-6 rounded-lg border-l-4 border-yellow-500">
+                  <h3 className="text-xl font-semibold text-black mb-3">2011 - Sociedade Familiar</h3>
+                  <p className="text-gray-800 leading-relaxed">
+                    Marcos Eduardo da Silva, carinhosamente chamado de "Du", filho do Sr. Marcão, 
+                    tornou-se sócio da empresa. Juntos, pai e filho trabalharam lado a lado por 13 anos, 
+                    consolidando a tradição familiar no negócio.
+                  </p>
+                </div>
+                
+                <div className="bg-yellow-50 p-6 rounded-lg border-l-4 border-yellow-500">
+                  <h3 className="text-xl font-semibold text-black mb-3">2019 - Nova Geração</h3>
+                  <p className="text-gray-800 leading-relaxed">
+                    O Sr. Marcão decidiu se aposentar, passando o controle total da empresa para 
+                    seu filho Marcos Eduardo. Uma transição natural que mantém vivos os valores 
+                    e a dedicação que sempre caracterizaram a Marcão Sucatas.
+                  </p>
                 </div>
               </div>
             </div>
@@ -60,63 +60,66 @@ const AboutUs = () => {
             {/* Right Column - Image */}
             <div className="lg:w-1/2 w-full">
               <div className="relative max-w-md mx-auto lg:max-w-none">
-                <div className="bg-ds3-gold/20 w-full h-full absolute -left-3 sm:-left-6 -top-3 sm:-top-6 rounded-lg"></div>
-                <img alt="Trabalhador com EPIs completos" className="relative z-10 rounded-lg shadow-lg w-full object-cover h-64 sm:h-80 lg:h-96" src="/lovable-uploads/fc1a51fc-819d-4256-80d4-f9905e0f4f9c.jpg" />
+                <div className="bg-yellow-500/20 w-full h-full absolute -left-3 sm:-left-6 -top-3 sm:-top-6 rounded-lg"></div>
+                <img 
+                  alt="Família trabalhando no negócio de sucata" 
+                  className="relative z-10 rounded-lg shadow-lg w-full object-cover h-64 sm:h-80 lg:h-96" 
+                  src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?q=80&w=1926&auto=format&fit=crop" 
+                />
               </div>
             </div>
           </div>
         </div>
       </section>
       
-      {/* Dark Section - Nossa Qualidade */}
-      <section id="technology" className="py-12 sm:py-16 lg:py-20 text-white bg-transparent">
+      {/* Nossos Valores */}
+      <section className="py-12 sm:py-16 lg:py-20 bg-gray-50">
         <div className="container-custom px-4">
-          <div className="mb-8 sm:mb-12 text-center">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4 sm:mb-6 text-gray-900">Qualidade e Certificação</h2>
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-black mb-6">Nossos Valores</h2>
+            <p className="text-lg text-gray-700 leading-relaxed">
+              Os princípios que nos guiam desde o primeiro dia
+            </p>
           </div>
           
-          <div className="flex flex-col lg:flex-row gap-8 sm:gap-12 items-center">
-            {/* Left Column - Image */}
-            <div className="lg:w-1/2 w-full order-2 lg:order-1">
-              <div className="relative max-w-md mx-auto lg:max-w-none">
-                <img alt="Equipamentos de proteção individual certificados" className="rounded-lg w-full object-cover h-64 sm:h-80 lg:h-96" src="/lovable-uploads/a7843544-f0fb-403c-a7e1-040baedbbb2e.jpg" />
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="text-center">
+              <div className="bg-yellow-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Users className="w-8 h-8 text-black" />
               </div>
+              <h3 className="text-xl font-semibold text-black mb-3">Tradição Familiar</h3>
+              <p className="text-gray-700 leading-relaxed">
+                Mantemos os valores familiares que construíram nossa empresa, 
+                baseados em confiança e relacionamento próximo com nossos clientes.
+              </p>
             </div>
             
-            {/* Right Column - Content */}
-            <div className="lg:w-1/2 space-y-4 sm:space-y-6 order-1 lg:order-2 text-center lg:text-left">
-              <p className="text-zinc-950 text-sm sm:text-base leading-relaxed">
-                Todos os nossos EPIs são rigorosamente testados em laboratórios credenciados pelo 
-                INMETRO e possuem Certificado de Aprovação (CA) válido, garantindo total conformidade 
-                com as exigências das Normas Regulamentadoras do Ministério do Trabalho.
-              </p>
-              
-              <Card className="bg-ds3-dark border border-gray-700">
-                <CardContent className="p-4 sm:p-6">
-                  <p className="text-ds3-gold font-medium mb-2 text-sm sm:text-base">CA - Certificado de Aprovação</p>
-                  <p className="text-white text-sm sm:text-base leading-relaxed">
-                    O CA é obrigatório para todos os EPIs comercializados no Brasil, garantindo que 
-                    o equipamento atende aos requisitos mínimos de segurança e qualidade.
-                  </p>
-                </CardContent>
-              </Card>
-              
-              <p className="text-zinc-950 text-sm sm:text-base leading-relaxed">
-                Mantemos parcerias com os principais fabricantes nacionais e internacionais, 
-                oferecendo sempre produtos de última geração com tecnologia avançada para 
-                máxima proteção e conforto do usuário.
-              </p>
-              
-              <div className="bg-ds3-gold/10 p-4 sm:p-6 rounded-lg border-l-4 border-ds3-gold">
-                <p className="text-zinc-950 text-sm sm:text-base leading-relaxed">
-                  <strong>Compromisso com a segurança:</strong> A escolha do EPI correto pode salvar vidas. 
-                  Por isso, oferecemos treinamentos e orientações para o uso adequado de cada equipamento.
-                </p>
+            <div className="text-center">
+              <div className="bg-yellow-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Award className="w-8 h-8 text-black" />
               </div>
+              <h3 className="text-xl font-semibold text-black mb-3">Honestidade</h3>
+              <p className="text-gray-700 leading-relaxed">
+                Praticamos preços justos e transparentes, construindo relacionamentos 
+                duradouros baseados na confiança mútua.
+              </p>
+            </div>
+            
+            <div className="text-center">
+              <div className="bg-yellow-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Truck className="w-8 h-8 text-black" />
+              </div>
+              <h3 className="text-xl font-semibold text-black mb-3">Compromisso</h3>
+              <p className="text-gray-700 leading-relaxed">
+                Garantimos qualidade no atendimento e pontualidade nas coletas, 
+                sempre priorizando a satisfação do cliente.
+              </p>
             </div>
           </div>
         </div>
       </section>
-    </>;
+    </>
+  );
 };
+
 export default AboutUs;

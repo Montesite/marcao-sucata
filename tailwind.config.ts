@@ -62,11 +62,6 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
-				},
-				ds3: {
-					gold: '#f2cd69', // Gold color (30%)
-					dark: '#131619', // Dark color (10%)
-					white: '#ffffff', // White (60%)
 				}
 			},
 			borderRadius: {

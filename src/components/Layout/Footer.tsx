@@ -1,76 +1,78 @@
 
 import React from 'react';
-import { Phone, Mail, MapPin, Facebook, Instagram, Twitter, Linkedin } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 
 const Footer = () => {
   return (
-    <footer className="bg-ds3-dark text-white">
+    <footer className="bg-black text-white">
       <div className="container-custom py-12 md:py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {/* Contact Information */}
+          {/* Company Info */}
           <div className="animate-fade-in">
-            <h3 className="text-xl font-semibold mb-6">Contato</h3>
+            <div className="bg-yellow-500 text-black px-3 py-2 rounded-lg font-bold text-lg inline-block mb-4">
+              MARCÃO SUCATAS
+            </div>
+            <p className="text-gray-300 leading-relaxed mb-4">
+              Tradição familiar desde 2001 na compra e venda de materiais metálicos. 
+              Honestidade, qualidade e os melhores preços da região.
+            </p>
+            <p className="text-yellow-500 font-medium">
+              "Uma empresa que cresceu com você"
+            </p>
+          </div>
+          
+          {/* Contact Information */}
+          <div className="animate-fade-in" style={{ animationDelay: '0.1s' }}>
+            <h3 className="text-xl font-semibold mb-6 text-yellow-500">Contato</h3>
             <ul className="space-y-4">
               <li className="flex items-start">
-                <Phone className="mr-3 mt-1 flex-shrink-0 text-ds3-gold" size={18} />
-                <span>(11) 98765-4321</span>
+                <Phone className="mr-3 mt-1 flex-shrink-0 text-yellow-500" size={18} />
+                <span>(14) 99752-3632</span>
               </li>
               <li className="flex items-start">
-                <Mail className="mr-3 mt-1 flex-shrink-0 text-ds3-gold" size={18} />
-                <span>vendas@safeguardepis.com.br</span>
+                <Mail className="mr-3 mt-1 flex-shrink-0 text-yellow-500" size={18} />
+                <span>sucatamarcao8@gmail.com</span>
               </li>
               <li className="flex items-start">
-                <MapPin className="mr-3 mt-1 flex-shrink-0 text-ds3-gold" size={18} />
-                <span>Rua da Segurança, 123 - Centro, São Paulo - SP, 01000-000</span>
+                <MapPin className="mr-3 mt-1 flex-shrink-0 text-yellow-500" size={18} />
+                <span>Rua Fernando Ferreira de Souza, 10<br />JD Santa Maria, Lins - SP</span>
               </li>
             </ul>
           </div>
           
-          {/* Quick Links */}
-          <div className="animate-fade-in" style={{ animationDelay: '0.1s' }}>
-            <h3 className="text-xl font-semibold mb-6">Links Rápidos</h3>
-            <ul className="space-y-3">
-              <li>
-                <a href="#about" className="hover:text-ds3-gold transition-colors duration-300 inline-block">Sobre Nós</a>
-              </li>
-              <li>
-                <a href="#services" className="hover:text-ds3-gold transition-colors duration-300 inline-block">Produtos</a>
-              </li>
-              <li>
-                <a href="#technology" className="hover:text-ds3-gold transition-colors duration-300 inline-block">Qualidade</a>
-              </li>
-              <li>
-                <a href="#clients" className="hover:text-ds3-gold transition-colors duration-300 inline-block">Clientes</a>
-              </li>
-              <li>
-                <a href="#contact" className="hover:text-ds3-gold transition-colors duration-300 inline-block">Contato</a>
-              </li>
-            </ul>
-          </div>
-          
-          {/* Social Media */}
+          {/* Working Hours */}
           <div className="animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            <h3 className="text-xl font-semibold mb-6">Redes Sociais</h3>
-            <div className="flex space-x-4 mb-6">
-              <a href="#" className="bg-white/10 hover:bg-ds3-gold hover:text-ds3-dark transition-colors duration-300 p-2 rounded-full">
-                <Facebook size={20} />
-              </a>
-              <a href="#" className="bg-white/10 hover:bg-ds3-gold hover:text-ds3-dark transition-colors duration-300 p-2 rounded-full">
-                <Instagram size={20} />
-              </a>
-              <a href="#" className="bg-white/10 hover:bg-ds3-gold hover:text-ds3-dark transition-colors duration-300 p-2 rounded-full">
-                <Twitter size={20} />
-              </a>
-              <a href="#" className="bg-white/10 hover:bg-ds3-gold hover:text-ds3-dark transition-colors duration-300 p-2 rounded-full">
-                <Linkedin size={20} />
-              </a>
+            <h3 className="text-xl font-semibold mb-6 text-yellow-500">Horário de Funcionamento</h3>
+            <div className="space-y-3">
+              <div className="flex items-center">
+                <Clock className="mr-3 text-yellow-500" size={18} />
+                <div>
+                  <p className="font-medium">Segunda - Sexta</p>
+                  <p className="text-gray-300">08:00 - 17:00</p>
+                </div>
+              </div>
+              <div className="flex items-center">
+                <Clock className="mr-3 text-yellow-500" size={18} />
+                <div>
+                  <p className="font-medium">Sábado</p>
+                  <p className="text-gray-300">08:00 - 12:00</p>
+                </div>
+              </div>
+              <div className="flex items-center">
+                <Clock className="mr-3 text-yellow-500" size={18} />
+                <div>
+                  <p className="font-medium">Domingo</p>
+                  <p className="text-gray-300">Fechado</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
         
         {/* Copyright */}
         <div className="border-t border-white/10 mt-10 pt-6 text-center text-sm text-white/70">
-          <p>© {new Date().getFullYear()} Safeguard EPIs. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} Marcão Sucatas. Todos os direitos reservados.</p>
+          <p className="mt-2">Desenvolvido com dedicação para servir melhor você.</p>
         </div>
       </div>
     </footer>
