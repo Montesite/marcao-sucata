@@ -1,20 +1,26 @@
-
 import React from 'react';
 import { Phone, Mail, MapPin } from 'lucide-react';
 import { useIsMobile } from '../hooks/use-mobile';
-
 const Contact = () => {
   const isMobile = useIsMobile();
-
-  const phoneNumbers = [
-    { number: '(14) 3523-4396', href: 'tel:+551435234396', label: 'Fixo' },
-    { number: '(14) 99752-3632', href: 'tel:+5514997523632', label: 'WhatsApp' },
-    { number: '(14) 99799-3632', href: 'tel:+5514997993632', label: 'Celular' },
-    { number: '(14) 99763-2442', href: 'tel:+5514997632442', label: 'Celular' }
-  ];
-
-  return (
-    <section id="contato" className="section bg-gray-50">
+  const phoneNumbers = [{
+    number: '(14) 3523-4396',
+    href: 'tel:+551435234396',
+    label: 'Fixo'
+  }, {
+    number: '(14) 99752-3632',
+    href: 'tel:+5514997523632',
+    label: 'WhatsApp'
+  }, {
+    number: '(14) 99799-3632',
+    href: 'tel:+5514997993632',
+    label: 'Celular'
+  }, {
+    number: '(14) 99763-2442',
+    href: 'tel:+5514997632442',
+    label: 'Celular'
+  }];
+  return <section id="contato" className="section bg-gray-50">
       <div className="container-custom py-8 sm:py-12 lg:py-16 xl:py-20 px-4 sm:px-6">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8 lg:mb-12">
@@ -32,12 +38,7 @@ const Contact = () => {
           <div className="bg-white rounded-xl shadow-sm overflow-hidden animate-fade-in hover:shadow-md transition-all">
             <div className="bg-green-500 p-3 sm:p-4 lg:p-6 flex items-center justify-center">
               <picture>
-                <img 
-                  src="/lovable-uploads/1fa16bc1-908d-4a63-9c7f-88a25f117f80.png" 
-                  alt="WhatsApp" 
-                  className="w-10 h-10 xs:w-12 xs:h-12 sm:w-16 sm:h-16"
-                  loading="lazy"
-                />
+                <img src="/lovable-uploads/1fa16bc1-908d-4a63-9c7f-88a25f117f80.png" alt="WhatsApp" className="w-10 h-10 xs:w-12 xs:h-12 sm:w-16 sm:h-16" loading="lazy" />
               </picture>
             </div>
             <div className="p-3 sm:p-4 lg:p-6 text-center">
@@ -51,8 +52,8 @@ const Contact = () => {
           
           {/* Phone Card */}
           <div className="bg-white rounded-xl shadow-sm overflow-hidden animate-fade-in hover:shadow-md transition-all" style={{
-            animationDelay: '0.1s'
-          }}>
+          animationDelay: '0.1s'
+        }}>
             <div className="bg-yellow-500 p-3 sm:p-4 lg:p-6 flex items-center justify-center">
               <Phone className="w-10 h-10 xs:w-12 xs:h-12 sm:w-16 sm:h-16 text-black" />
             </div>
@@ -60,24 +61,18 @@ const Contact = () => {
               <h3 className="text-sm xs:text-base sm:text-lg font-semibold text-black mb-2">Telefones</h3>
               <p className="text-xs xs:text-sm sm:text-base text-gray-600 mb-3 sm:mb-4">Fale diretamente conosco</p>
               <div className="space-y-2">
-                {phoneNumbers.map((phone, index) => (
-                  <a 
-                    key={index}
-                    href={phone.href} 
-                    className="bg-black hover:bg-gray-800 text-yellow-500 px-2 sm:px-3 py-2 rounded-md inline-flex items-center justify-center gap-1 transition-all font-medium text-xs sm:text-sm w-full min-h-[36px]"
-                  >
+                {phoneNumbers.map((phone, index) => <a key={index} href={phone.href} className="bg-black hover:bg-gray-800 text-yellow-500 px-2 sm:px-3 py-2 rounded-md inline-flex items-center justify-center gap-1 transition-all font-medium text-xs sm:text-sm w-full min-h-[36px]">
                     <span>{phone.number}</span>
-                    <span className="text-yellow-400 text-xs">({phone.label})</span>
-                  </a>
-                ))}
+                    
+                  </a>)}
               </div>
             </div>
           </div>
           
           {/* Email Card */}
           <div className="bg-white rounded-xl shadow-sm overflow-hidden animate-fade-in hover:shadow-md transition-all sm:col-span-2 lg:col-span-1" style={{
-            animationDelay: '0.2s'
-          }}>
+          animationDelay: '0.2s'
+        }}>
             <div className="bg-black p-3 sm:p-4 lg:p-6 flex items-center justify-center">
               <Mail className="w-10 h-10 xs:w-12 xs:h-12 sm:w-16 sm:h-16 text-yellow-500" />
             </div>
@@ -133,24 +128,13 @@ const Contact = () => {
             
             {/* Google Maps Embed */}
             <div className="w-full h-48 xs:h-56 sm:h-64 lg:h-80 rounded-lg overflow-hidden">
-              <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3708.8!2d-49.7463!3d-21.6702!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDQwJzEyLjciUyA0OcKwNDQnNDYuNyJX!5e0!3m2!1spt-BR!2sbr!4v1635000000000!5m2!1spt-BR!2sbr&q=Rua+Fernando+Ferreira+de+Souza+10+Lins+SP" 
-                width="100%" 
-                height="100%" 
-                style={{
-                  border: 0
-                }} 
-                allowFullScreen 
-                loading="lazy" 
-                referrerPolicy="no-referrer-when-downgrade" 
-                title="Localização da Marcão Sucatas"
-              ></iframe>
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3708.8!2d-49.7463!3d-21.6702!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDQwJzEyLjciUyA0OcKwNDQnNDYuNyJX!5e0!3m2!1spt-BR!2sbr!4v1635000000000!5m2!1spt-BR!2sbr&q=Rua+Fernando+Ferreira+de+Souza+10+Lins+SP" width="100%" height="100%" style={{
+              border: 0
+            }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Localização da Marcão Sucatas"></iframe>
             </div>
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Contact;
