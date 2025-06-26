@@ -6,7 +6,7 @@ const Hero = () => {
   const isMobile = useIsMobile();
 
   return (
-    <section className="relative h-screen min-h-[500px] sm:min-h-[600px] flex items-center pt-16 sm:pt-24" id="inicio">
+    <section className="relative h-screen min-h-[500px] sm:min-h-[600px] flex items-center pt-24 sm:pt-32" id="inicio">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 

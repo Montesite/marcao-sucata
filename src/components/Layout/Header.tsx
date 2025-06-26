@@ -41,8 +41,8 @@ const Header = () => {
         </div>
       </div>
       
-      {/* Main Header */}
-      <header className="absolute w-full z-10 top-6 sm:top-10" style={{backgroundColor: '#474747'}}>
+      {/* Main Header - Positioned directly below top bar */}
+      <header className="absolute w-full z-10 top-0" style={{backgroundColor: '#474747', marginTop: '2.5rem'}}>
         <div className="container-custom py-2 sm:py-4">
           <div className="flex justify-between items-center">
             {/* Logo */}
