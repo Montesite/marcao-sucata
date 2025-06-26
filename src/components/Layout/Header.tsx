@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, Menu, X } from 'lucide-react';
@@ -46,11 +45,13 @@ const Header = () => {
         <div className="container-custom py-2 sm:py-4">
           <div className="flex justify-between items-center">
             {/* Logo */}
-            <Link to="/" className="text-xl sm:text-2xl font-semibold transition-all duration-300 transform hover:scale-[1.02]">
+            <Link to="/" className="transition-all duration-300 transform hover:scale-[1.02]">
               <div className="flex items-center">
-                <div className="bg-yellow-500 text-black px-3 py-2 rounded-lg font-bold text-lg sm:text-xl">
-                  MARCÃO SUCATAS
-                </div>
+                <img 
+                  src="/lovable-uploads/5d709bb6-b3eb-47d9-ac24-77b5442d684e.png" 
+                  alt="Marcão Sucatas - Logo" 
+                  className="h-12 sm:h-16 md:h-20 w-auto"
+                />
               </div>
             </Link>
             
@@ -101,10 +102,12 @@ const Header = () => {
       <div className={`fixed top-0 left-0 w-full h-full bg-black z-50 transform transition-transform duration-300 ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
         <div className="container-custom py-4 h-full flex flex-col">
           <div className="flex justify-between items-center mb-8 pt-4">
-            <Link to="/" className="text-xl font-semibold" onClick={() => setIsMobileMenuOpen(false)}>
-              <div className="bg-yellow-500 text-black px-3 py-2 rounded-lg font-bold">
-                MARCÃO SUCATAS
-              </div>
+            <Link to="/" className="transition-all duration-300" onClick={() => setIsMobileMenuOpen(false)}>
+              <img 
+                src="/lovable-uploads/5d709bb6-b3eb-47d9-ac24-77b5442d684e.png" 
+                alt="Marcão Sucatas - Logo" 
+                className="h-12 w-auto"
+              />
             </Link>
             <button className="text-white hover:text-yellow-500 focus:outline-none p-2" onClick={toggleMobileMenu}>
               <X size={20} />
