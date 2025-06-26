@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, Menu, X } from 'lucide-react';
@@ -41,7 +42,7 @@ const Header = () => {
       </div>
       
       {/* Main Header */}
-      <header className="absolute w-full bg-transparent z-10 top-6 sm:top-10">
+      <header className="absolute w-full z-10 top-6 sm:top-10" style={{backgroundColor: '#474747'}}>
         <div className="container-custom py-2 sm:py-4">
           <div className="flex justify-between items-center">
             {/* Logo */}

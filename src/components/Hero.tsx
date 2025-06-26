@@ -10,8 +10,8 @@ const Hero = () => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?q=80&w=2069&auto=format&fit=crop" 
-          alt="Depósito de sucata com materiais metálicos organizados" 
+          src="/lovable-uploads/1b2f6e7c-ca52-4429-87b7-1ed727379d2b.png" 
+          alt="Depósito de sucata com materiais metálicos organizados em prateleiras" 
           className="w-full h-full object-cover object-center" 
         />
         <div className="absolute inset-0 bg-black/60"></div>
