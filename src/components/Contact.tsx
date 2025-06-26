@@ -1,6 +1,8 @@
+
 import React from 'react';
 import { Phone, Mail, MapPin } from 'lucide-react';
 import { useIsMobile } from '../hooks/use-mobile';
+
 const Contact = () => {
   const isMobile = useIsMobile();
   const phoneNumbers = [{
@@ -20,7 +22,9 @@ const Contact = () => {
     href: 'tel:+5514997632442',
     label: 'Celular'
   }];
-  return <section id="contato" className="section bg-gray-50">
+
+  return (
+    <section id="contato" className="section bg-gray-50">
       <div className="container-custom py-8 sm:py-12 lg:py-16 xl:py-20 px-4 sm:px-6">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8 lg:mb-12">
@@ -112,7 +116,7 @@ const Contact = () => {
                 <div className="space-y-2 sm:space-y-3">
                   <div className="flex flex-col xs:flex-row xs:justify-between gap-1 xs:gap-0">
                     <span className="text-xs xs:text-sm sm:text-base text-gray-700">Segunda - Sexta:</span>
-                    <span className="font-medium text-black text-xs xs:text-sm sm:text-base">08:00 - 17:00</span>
+                    <span className="font-medium text-black text-xs xs:text-sm sm:text-base">08:00 - 18:00</span>
                   </div>
                   <div className="flex flex-col xs:flex-row xs:justify-between gap-1 xs:gap-0">
                     <span className="text-xs xs:text-sm sm:text-base text-gray-700">Sábado:</span>
@@ -135,6 +139,8 @@ const Contact = () => {
           </div>
         </div>
       </div>
-    </section>;
+    </section>
+  );
 };
+
 export default Contact;

@@ -53,7 +53,7 @@ const Footer = () => {
                 <Clock className="mr-3 text-yellow-500" size={18} />
                 <div>
                   <p className="font-medium">Segunda - Sexta</p>
-                  <p className="text-gray-300">08:00 - 17:00</p>
+                  <p className="text-gray-300">08:00 - 18:00</p>
                 </div>
               </div>
               <div className="flex items-center">
