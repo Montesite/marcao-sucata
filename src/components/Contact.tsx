@@ -6,6 +6,13 @@ import { useIsMobile } from '../hooks/use-mobile';
 const Contact = () => {
   const isMobile = useIsMobile();
 
+  const phoneNumbers = [
+    { number: '(14) 3523-4396', href: 'tel:+551435234396', label: 'Fixo' },
+    { number: '(14) 99752-3632', href: 'tel:+5514997523632', label: 'WhatsApp' },
+    { number: '(14) 99799-3632', href: 'tel:+5514997993632', label: 'Celular' },
+    { number: '(14) 99763-2442', href: 'tel:+5514997632442', label: 'Celular' }
+  ];
+
   return (
     <section id="contato" className="section bg-gray-50">
       <div className="container-custom py-8 sm:py-12 lg:py-16 xl:py-20 px-4 sm:px-6">
@@ -50,11 +57,20 @@ const Contact = () => {
               <Phone className="w-10 h-10 xs:w-12 xs:h-12 sm:w-16 sm:h-16 text-black" />
             </div>
             <div className="p-3 sm:p-4 lg:p-6 text-center">
-              <h3 className="text-sm xs:text-base sm:text-lg font-semibold text-black mb-2">Telefone</h3>
+              <h3 className="text-sm xs:text-base sm:text-lg font-semibold text-black mb-2">Telefones</h3>
               <p className="text-xs xs:text-sm sm:text-base text-gray-600 mb-3 sm:mb-4">Fale diretamente conosco</p>
-              <a href="tel:+5514997523632" className="bg-black hover:bg-gray-800 text-yellow-500 px-3 xs:px-4 sm:px-6 py-2 sm:py-3 rounded-md inline-flex items-center justify-center gap-2 transition-all font-medium text-xs xs:text-sm sm:text-base w-full min-h-[40px] sm:min-h-[44px]">
-                <span>(14) 99752-3632</span>
-              </a>
+              <div className="space-y-2">
+                {phoneNumbers.map((phone, index) => (
+                  <a 
+                    key={index}
+                    href={phone.href} 
+                    className="bg-black hover:bg-gray-800 text-yellow-500 px-2 sm:px-3 py-2 rounded-md inline-flex items-center justify-center gap-1 transition-all font-medium text-xs sm:text-sm w-full min-h-[36px]"
+                  >
+                    <span>{phone.number}</span>
+                    <span className="text-yellow-400 text-xs">({phone.label})</span>
+                  </a>
+                ))}
+              </div>
             </div>
           </div>
           

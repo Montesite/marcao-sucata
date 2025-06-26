@@ -27,7 +27,12 @@ const Footer = () => {
             <ul className="space-y-4">
               <li className="flex items-start">
                 <Phone className="mr-3 mt-1 flex-shrink-0 text-yellow-500" size={18} />
-                <span>(14) 99752-3632</span>
+                <div>
+                  <span>(14) 3523-4396 (Fixo)</span><br />
+                  <span>(14) 99752-3632 (WhatsApp)</span><br />
+                  <span>(14) 99799-3632</span><br />
+                  <span>(14) 99763-2442</span>
+                </div>
               </li>
               <li className="flex items-start">
                 <Mail className="mr-3 mt-1 flex-shrink-0 text-yellow-500" size={18} />

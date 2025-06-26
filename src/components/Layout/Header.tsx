@@ -33,10 +33,17 @@ const Header = () => {
             <span className="hidden sm:inline">sucatamarcao8@gmail.com</span>
             <span className="sm:hidden">Email</span>
           </a>
-          <a href="tel:+5514997523632" className="flex items-center text-xs sm:text-sm hover:text-yellow-500 transition-colors">
-            <Phone size={12} className="mr-1 sm:mr-2 sm:w-4 sm:h-4" />
-            <span>(14) 99752-3632</span>
-          </a>
+          <div className="flex items-center gap-2 sm:gap-3">
+            <a href="tel:+551435234396" className="flex items-center text-xs sm:text-sm hover:text-yellow-500 transition-colors">
+              <Phone size={12} className="mr-1 sm:mr-2 sm:w-4 sm:h-4" />
+              <span className="hidden md:inline">(14) 3523-4396</span>
+              <span className="md:hidden">Fixo</span>
+            </a>
+            <a href="tel:+5514997523632" className="flex items-center text-xs sm:text-sm hover:text-yellow-500 transition-colors">
+              <Phone size={12} className="mr-1 sm:mr-2 sm:w-4 sm:h-4" />
+              <span>(14) 99752-3632</span>
+            </a>
+          </div>
         </div>
       </div>
       
@@ -163,9 +170,21 @@ const Header = () => {
           
           <div className="mt-auto pb-6 sm:pb-8">
             <div className="text-white/70 space-y-3 sm:space-y-4">
+              <a href="tel:+551435234396" className="flex items-center text-sm hover:text-yellow-500 transition-colors py-2 min-h-[40px]">
+                <Phone size={14} className="mr-2 sm:w-4 sm:h-4" />
+                (14) 3523-4396 (Fixo)
+              </a>
               <a href="tel:+5514997523632" className="flex items-center text-sm hover:text-yellow-500 transition-colors py-2 min-h-[40px]">
                 <Phone size={14} className="mr-2 sm:w-4 sm:h-4" />
-                (14) 99752-3632
+                (14) 99752-3632 (WhatsApp)
+              </a>
+              <a href="tel:+5514997993632" className="flex items-center text-sm hover:text-yellow-500 transition-colors py-2 min-h-[40px]">
+                <Phone size={14} className="mr-2 sm:w-4 sm:h-4" />
+                (14) 99799-3632
+              </a>
+              <a href="tel:+5514997632442" className="flex items-center text-sm hover:text-yellow-500 transition-colors py-2 min-h-[40px]">
+                <Phone size={14} className="mr-2 sm:w-4 sm:h-4" />
+                (14) 99763-2442
               </a>
               <a href="mailto:sucatamarcao8@gmail.com" className="flex items-center text-sm hover:text-yellow-500 transition-colors py-2 min-h-[40px]">
                 <Mail size={14} className="mr-2 sm:w-4 sm:h-4" />
