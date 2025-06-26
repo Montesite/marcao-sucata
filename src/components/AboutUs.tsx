@@ -1,10 +1,7 @@
-
 import React from 'react';
 import { Check, Users, Award, Truck } from 'lucide-react';
-
 const AboutUs = () => {
-  return (
-    <>
+  return <>
       {/* História da Empresa */}
       <section id="sobre" className="py-12 sm:py-16 lg:py-20 bg-white">
         <div className="container-custom px-4">
@@ -61,11 +58,7 @@ const AboutUs = () => {
             <div className="lg:w-1/2 w-full">
               <div className="relative max-w-md mx-auto lg:max-w-none">
                 <div className="bg-yellow-500/20 w-full h-full absolute -left-3 sm:-left-6 -top-3 sm:-top-6 rounded-lg"></div>
-                <img 
-                  alt="Família trabalhando no negócio de sucata" 
-                  className="relative z-10 rounded-lg shadow-lg w-full object-cover h-64 sm:h-80 lg:h-96" 
-                  src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?q=80&w=1926&auto=format&fit=crop" 
-                />
+                <img alt="Família trabalhando no negócio de sucata" className="relative z-10 rounded-lg shadow-lg w-full object-cover h-64 sm:h-80 lg:h-96" src="https://zipline.zipticket.com.br/submod/download.php?disposition=inline&chave=00.262473.17d0.3e1b.627&nome=744947194872911.jpeg" />
               </div>
             </div>
           </div>
@@ -118,8 +111,6 @@ const AboutUs = () => {
           </div>
         </div>
       </section>
-    </>
-  );
+    </>;
 };
-
 export default AboutUs;
