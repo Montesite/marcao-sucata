@@ -1,17 +1,13 @@
-
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, Menu, X } from 'lucide-react';
 import { useIsMobile } from '../../hooks/use-mobile';
-
 const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const isMobile = useIsMobile();
-
   const toggleMobileMenu = () => {
     setIsMobileMenuOpen(!isMobileMenuOpen);
   };
-
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
@@ -23,11 +19,9 @@ const Header = () => {
       setIsMobileMenuOpen(false);
     }
   };
-
-  return (
-    <>
+  return <>
       {/* Top Bar */}
-      <div className="bg-black text-white py-1 sm:py-2">
+      <div className="bg-black text-white py-1 my-0 sm:py-[16px]">
         <div className="container-custom flex justify-end items-center gap-2 sm:gap-6">
           <a href="mailto:sucatamarcao8@gmail.com" className="flex items-center text-xs sm:text-sm hover:text-yellow-500 transition-colors">
             <Mail size={14} className="mr-1 sm:mr-2" />
@@ -42,51 +36,50 @@ const Header = () => {
       </div>
       
       {/* Main Header - Positioned directly below top bar */}
-      <header className="absolute w-full z-10 top-0" style={{backgroundColor: '#474747', marginTop: '2.5rem'}}>
+      <header className="absolute w-full z-10 top-0" style={{
+      backgroundColor: '#474747',
+      marginTop: '2.5rem'
+    }}>
         <div className="container-custom py-2 sm:py-4">
           <div className="flex justify-between items-center">
             {/* Logo */}
             <Link to="/" className="transition-all duration-300 transform hover:scale-[1.02]">
               <div className="flex items-center">
-                <img 
-                  src="/lovable-uploads/5d709bb6-b3eb-47d9-ac24-77b5442d684e.png" 
-                  alt="Marcão Sucatas - Logo" 
-                  className="h-12 sm:h-16 md:h-20 w-auto"
-                />
+                <img src="/lovable-uploads/5d709bb6-b3eb-47d9-ac24-77b5442d684e.png" alt="Marcão Sucatas - Logo" className="h-12 sm:h-16 md:h-20 w-auto" />
               </div>
             </Link>
             
             {/* Desktop Navigation */}
             <nav className="hidden lg:flex items-center space-x-4 xl:space-x-6">
               <a href="#inicio" onClick={e => {
-                e.preventDefault();
-                scrollToSection('inicio');
-              }} className="nav-link text-white hover:text-yellow-500 cursor-pointer text-sm xl:text-base">
+              e.preventDefault();
+              scrollToSection('inicio');
+            }} className="nav-link text-white hover:text-yellow-500 cursor-pointer text-sm xl:text-base">
                 Início
               </a>
               <a href="#sobre" onClick={e => {
-                e.preventDefault();
-                scrollToSection('sobre');
-              }} className="nav-link text-white hover:text-yellow-500 cursor-pointer text-sm xl:text-base">
+              e.preventDefault();
+              scrollToSection('sobre');
+            }} className="nav-link text-white hover:text-yellow-500 cursor-pointer text-sm xl:text-base">
                 Sobre
               </a>
               <a href="#servicos" onClick={e => {
-                e.preventDefault();
-                scrollToSection('servicos');
-              }} className="nav-link text-white hover:text-yellow-500 cursor-pointer text-sm xl:text-base">
+              e.preventDefault();
+              scrollToSection('servicos');
+            }} className="nav-link text-white hover:text-yellow-500 cursor-pointer text-sm xl:text-base">
                 Serviços
               </a>
               <a href="#contato" onClick={e => {
-                e.preventDefault();
-                scrollToSection('contato');
-              }} className="nav-link text-white hover:text-yellow-500 cursor-pointer text-sm xl:text-base">
+              e.preventDefault();
+              scrollToSection('contato');
+            }} className="nav-link text-white hover:text-yellow-500 cursor-pointer text-sm xl:text-base">
                 Contato
               </a>
               
               <a href="#contato" onClick={e => {
-                e.preventDefault();
-                scrollToSection('contato');
-              }} className="ml-2 xl:ml-4 bg-yellow-500 hover:bg-yellow-400 text-black px-4 xl:px-6 py-2 rounded font-medium transition-all text-sm xl:text-base">
+              e.preventDefault();
+              scrollToSection('contato');
+            }} className="ml-2 xl:ml-4 bg-yellow-500 hover:bg-yellow-400 text-black px-4 xl:px-6 py-2 rounded font-medium transition-all text-sm xl:text-base">
                 SOLICITAR ORÇAMENTO
               </a>
             </nav>
@@ -104,11 +97,7 @@ const Header = () => {
         <div className="container-custom py-4 h-full flex flex-col">
           <div className="flex justify-between items-center mb-8 pt-4">
             <Link to="/" className="transition-all duration-300" onClick={() => setIsMobileMenuOpen(false)}>
-              <img 
-                src="/lovable-uploads/5d709bb6-b3eb-47d9-ac24-77b5442d684e.png" 
-                alt="Marcão Sucatas - Logo" 
-                className="h-12 w-auto"
-              />
+              <img src="/lovable-uploads/5d709bb6-b3eb-47d9-ac24-77b5442d684e.png" alt="Marcão Sucatas - Logo" className="h-12 w-auto" />
             </Link>
             <button className="text-white hover:text-yellow-500 focus:outline-none p-2" onClick={toggleMobileMenu}>
               <X size={20} />
@@ -117,34 +106,34 @@ const Header = () => {
           
           <div className="flex flex-col space-y-6 text-base sm:text-lg">
             <a href="#inicio" onClick={e => {
-              e.preventDefault();
-              scrollToSection('inicio');
-            }} className="text-white hover:text-yellow-500 cursor-pointer py-2">
+            e.preventDefault();
+            scrollToSection('inicio');
+          }} className="text-white hover:text-yellow-500 cursor-pointer py-2">
               Início
             </a>
             <a href="#sobre" onClick={e => {
-              e.preventDefault();
-              scrollToSection('sobre');
-            }} className="text-white hover:text-yellow-500 cursor-pointer py-2">
+            e.preventDefault();
+            scrollToSection('sobre');
+          }} className="text-white hover:text-yellow-500 cursor-pointer py-2">
               Sobre
             </a>
             <a href="#servicos" onClick={e => {
-              e.preventDefault();
-              scrollToSection('servicos');
-            }} className="text-white hover:text-yellow-500 cursor-pointer py-2">
+            e.preventDefault();
+            scrollToSection('servicos');
+          }} className="text-white hover:text-yellow-500 cursor-pointer py-2">
               Serviços
             </a>
             <a href="#contato" onClick={e => {
-              e.preventDefault();
-              scrollToSection('contato');
-            }} className="text-white hover:text-yellow-500 cursor-pointer py-2">
+            e.preventDefault();
+            scrollToSection('contato');
+          }} className="text-white hover:text-yellow-500 cursor-pointer py-2">
               Contato
             </a>
             
             <a href="#contato" onClick={e => {
-              e.preventDefault();
-              scrollToSection('contato');
-            }} className="bg-yellow-500 hover:bg-yellow-400 text-black px-6 py-3 rounded font-medium transition-all text-center mt-4">
+            e.preventDefault();
+            scrollToSection('contato');
+          }} className="bg-yellow-500 hover:bg-yellow-400 text-black px-6 py-3 rounded font-medium transition-all text-center mt-4">
               SOLICITAR ORÇAMENTO
             </a>
           </div>
@@ -163,8 +152,6 @@ const Header = () => {
           </div>
         </div>
       </div>
-    </>
-  );
+    </>;
 };
-
 export default Header;
