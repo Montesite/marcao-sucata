@@ -3,8 +3,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://marcaosucatas.com.br/sitemap.xml
-
+Sitemap: https://marcaosucata.com.br/sitemap.xml
 # Disallow admin and sensitive areas (if they exist in the future)
 Disallow: /admin/
 Disallow: /login/
